@@ -1258,5 +1258,10 @@
     "title": "Maximum Number of Items From Sale I",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-1459-apply-discount-every-n-orders": {
+    "title": "Apply Discount Every n Orders",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
