@@ -1263,5 +1263,10 @@
     "title": "Apply Discount Every n Orders",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-1308-smallest-string-with-swaps": {
+    "title": "Smallest String With Swaps",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
