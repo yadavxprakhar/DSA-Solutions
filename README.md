@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 1308 | 🟠 LC Smallest String With Swaps | ⚪ Unknown | Strings | 2026-12-02 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1308-smallest-string-with-swaps/smallest-string-with-swaps.java) |
 | 1459 | 🟠 LC Apply Discount Every N Orders | 🟡 Medium | General | 2026-11-30 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1459-apply-discount-every-n-orders/apply-discount-every-n-orders.java) |
 | 3742 | 🟠 LC Maximum Number Of Items From Sale I | 🟡 Medium | General | 2026-11-28 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.java) |
 | 3625 | 🟠 LC Stone Removal Game | 🟢 Easy | General | 2026-11-26 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3625-stone-removal-game/stone-removal-game.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 2361 | 🟠 LC Calculate Digit Sum Of A String | 🟢 Easy | Strings | 2026-11-16 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2361-calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.java) |
 | 1631 | 🟠 LC Number Of Sub Arrays With Odd Sum | 🟡 Medium | Arrays | 2026-11-15 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1631-number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.java) |
 | 3644 | 🟠 LC Minimum Positive Sum Subarray | 🟢 Easy | Arrays | 2026-11-14 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/tree/main/3644-minimum-positive-sum-subarray) |
-| 3674 | 🟠 LC Count Non Decreasing Subarrays After K Operations | 🔴 Hard | Arrays | 2026-11-13 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.java) |
 <!-- RECENT:END -->
 
 ---
