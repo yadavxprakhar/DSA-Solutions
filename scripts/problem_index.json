@@ -1273,5 +1273,10 @@
     "title": "First Matching Character From Both Ends",
     "difficulty": "easy",
     "platform": "leetcode"
+  },
+  "lc-1309-sort-items-by-groups-respecting-dependencies": {
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "difficulty": "hard",
+    "platform": "leetcode"
   }
 }

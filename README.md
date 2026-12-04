@@ -26,9 +26,9 @@ I'm **Prakhar Yadav**, a final-year CS student obsessed with building scalable s
 <!-- STATS:START -->
 | Platform | 🔵 Basic | 🟢 Easy | 🟡 Medium | 🔴 Hard | **Total** |
 |----------|----------|---------|-----------|---------|-----------|
-| ![LC](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white) LeetCode | — | 60 | 114 | 37 | **211** |
+| ![LC](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white) LeetCode | — | 60 | 114 | 38 | **212** |
 | ![GFG](https://img.shields.io/badge/GFG-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white) GeeksForGeeks | 8 | 16 | 17 | 2 | **43** |
-| **Combined** | — | 76 | 131 | 39 | **254** |
+| **Combined** | — | 76 | 131 | 40 | **255** |
 <!-- STATS:END -->
 
 ---
@@ -38,13 +38,13 @@ I'm **Prakhar Yadav**, a final-year CS student obsessed with building scalable s
 <!-- PLATFORM:START -->
 | | LeetCode | GeeksForGeeks |
 |--|----------|---------------|
-| Problems | 211 (83%) | 43 (17%) |
+| Problems | 212 (83%) | 43 (17%) |
 | Easy | 60 | 16 |
 | Medium | 114 | 17 |
-| Hard | 37 | 2 |
+| Hard | 38 | 2 |
 | Basic (GFG) | — | 8 |
 
-> 📦 **Total across both platforms: 254 problems solved**
+> 📦 **Total across both platforms: 255 problems solved**
 <!-- PLATFORM:END -->
 
 ---
@@ -113,7 +113,7 @@ DSA-Solutions/
 | Greedy | 4 | 0 | 2 | 2 | 0 |
 | Math | 10 | 0 | 7 | 3 | 0 |
 | Recursion | 9 | 0 | 0 | 9 | 0 |
-| Uncategorized | 131 | 4 | 36 | 63 | 28 |
+| Uncategorized | 132 | 4 | 36 | 63 | 29 |
 <!-- TOPICS:END -->
 
 ---
