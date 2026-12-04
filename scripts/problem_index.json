@@ -1268,5 +1268,10 @@
     "title": "Smallest String With Swaps",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-4264-first-matching-character-from-both-ends": {
+    "title": "First Matching Character From Both Ends",
+    "difficulty": "easy",
+    "platform": "leetcode"
   }
 }
