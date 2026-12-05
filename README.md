@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 3860 | 🟠 LC Resulting String After Adjacent Removals | ⚪ Unknown | Strings | 2026-12-05 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.java) |
 | 1309 | 🟠 LC Sort Items By Groups Respecting Dependencies | 🔴 Hard | General | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1309-sort-items-by-groups-respecting-dependencies/sort-items-by-groups-respecting-dependencies.java) |
 | 4264 | 🟠 LC First Matching Character From Both Ends | 🟢 Easy | Strings | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.java) |
 | 1308 | 🟠 LC Smallest String With Swaps | 🟡 Medium | Strings | 2026-12-02 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1308-smallest-string-with-swaps/smallest-string-with-swaps.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 1477 | 🟠 LC Product Of The Last K Numbers | 🟡 Medium | General | 2026-11-23 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.java) |
 | 2243 | 🟠 LC Check If All As Appears Before All Bs | 🟢 Easy | General | 2026-11-22 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2243-check-if-all-as-appears-before-all-bs/check-if-all-as-appears-before-all-bs.java) |
 | 2879 | 🟠 LC Minimum Changes To Make K Semi Palindromes | 🔴 Hard | Strings | 2026-11-17 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/tree/main/2879-minimum-changes-to-make-k-semi-palindromes) |
-| 2361 | 🟠 LC Calculate Digit Sum Of A String | 🟢 Easy | Strings | 2026-11-16 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2361-calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.java) |
 <!-- RECENT:END -->
 
 ---
