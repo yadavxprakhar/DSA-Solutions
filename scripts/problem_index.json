@@ -1278,5 +1278,10 @@
     "title": "Sort Items by Groups Respecting Dependencies",
     "difficulty": "hard",
     "platform": "leetcode"
+  },
+  "lc-3860-resulting-string-after-adjacent-removals": {
+    "title": "Resulting String After Adjacent Removals",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
