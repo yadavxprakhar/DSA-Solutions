@@ -1283,5 +1283,10 @@
     "title": "Resulting String After Adjacent Removals",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-2201-valid-arrangement-of-pairs": {
+    "title": "Valid Arrangement of Pairs",
+    "difficulty": "hard",
+    "platform": "leetcode"
   }
 }
