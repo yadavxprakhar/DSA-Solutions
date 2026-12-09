@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 2393 | 🟠 LC Match Substring After Replacement | ⚪ Unknown | Trees | 2026-12-09 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2393-match-substring-after-replacement/match-substring-after-replacement.java) |
 | 2201 | 🟠 LC Valid Arrangement Of Pairs | 🔴 Hard | General | 2026-12-06 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.java) |
 | 3860 | 🟠 LC Resulting String After Adjacent Removals | 🟡 Medium | Strings | 2026-12-05 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.java) |
 | 1309 | 🟠 LC Sort Items By Groups Respecting Dependencies | 🔴 Hard | General | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1309-sort-items-by-groups-respecting-dependencies/sort-items-by-groups-respecting-dependencies.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 4105 | 🟠 LC Smallest Unique Subarray | 🔴 Hard | Arrays | 2026-11-25 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4105-smallest-unique-subarray/smallest-unique-subarray.java) |
 | 3702 | 🟠 LC Maximum Subarray With Equal Products | 🟢 Easy | Arrays | 2026-11-24 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.java) |
 | 1477 | 🟠 LC Product Of The Last K Numbers | 🟡 Medium | General | 2026-11-23 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.java) |
-| 2243 | 🟠 LC Check If All As Appears Before All Bs | 🟢 Easy | General | 2026-11-22 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2243-check-if-all-as-appears-before-all-bs/check-if-all-as-appears-before-all-bs.java) |
 <!-- RECENT:END -->
 
 ---
