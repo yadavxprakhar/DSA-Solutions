@@ -1288,5 +1288,10 @@
     "title": "Valid Arrangement of Pairs",
     "difficulty": "hard",
     "platform": "leetcode"
+  },
+  "lc-2393-match-substring-after-replacement": {
+    "title": "Match Substring After Replacement",
+    "difficulty": "hard",
+    "platform": "leetcode"
   }
 }
