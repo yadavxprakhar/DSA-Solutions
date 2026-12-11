@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 4346 | 🟠 LC Subsequence After One Replacement | ⚪ Unknown | Dynamic Programming | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4346-subsequence-after-one-replacement/subsequence-after-one-replacement.java) |
 | 2388 | 🟠 LC Replace Elements In An Array | ⚪ Unknown | Arrays | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2388-replace-elements-in-an-array/replace-elements-in-an-array.java) |
 | 2393 | 🟠 LC Match Substring After Replacement | 🔴 Hard | Trees | 2026-12-09 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2393-match-substring-after-replacement/match-substring-after-replacement.java) |
 | 2201 | 🟠 LC Valid Arrangement Of Pairs | 🔴 Hard | General | 2026-12-06 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 3742 | 🟠 LC Maximum Number Of Items From Sale I | 🟡 Medium | General | 2026-11-28 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.java) |
 | 3625 | 🟠 LC Stone Removal Game | 🟢 Easy | General | 2026-11-26 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3625-stone-removal-game/stone-removal-game.java) |
 | 4105 | 🟠 LC Smallest Unique Subarray | 🔴 Hard | Arrays | 2026-11-25 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4105-smallest-unique-subarray/smallest-unique-subarray.java) |
-| 3702 | 🟠 LC Maximum Subarray With Equal Products | 🟢 Easy | Arrays | 2026-11-24 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.java) |
 <!-- RECENT:END -->
 
 ---
