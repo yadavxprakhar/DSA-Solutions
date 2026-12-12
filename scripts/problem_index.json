@@ -1303,5 +1303,10 @@
     "title": "Subsequence After One Replacement",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-4101-maximum-product-of-three-elements-after-one-replacement": {
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
