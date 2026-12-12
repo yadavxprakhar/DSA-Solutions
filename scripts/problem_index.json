@@ -1293,5 +1293,15 @@
     "title": "Match Substring After Replacement",
     "difficulty": "hard",
     "platform": "leetcode"
+  },
+  "lc-2388-replace-elements-in-an-array": {
+    "title": "Replace Elements in an Array",
+    "difficulty": "medium",
+    "platform": "leetcode"
+  },
+  "lc-4346-subsequence-after-one-replacement": {
+    "title": "Subsequence After One Replacement",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
