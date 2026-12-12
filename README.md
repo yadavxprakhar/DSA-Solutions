@@ -121,18 +121,20 @@ DSA-Solutions/
 ## 🔥 Recent Activity
 
 <!-- RECENT:START -->
-| # | Problem | Difficulty | Topic | Solution |
-|---|---------|------------|-------|---------|
-| 2634 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Minimum Common Value | 🟡 Medium | Two Pointers | [View →](./topics/two-pointers/2634-minimum-common-value/) |
-| 16 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) 3Sum Closest | 🟡 Medium | Two Pointers | [View →](./topics/two-pointers/16-3sum-closest/) |
-| 15 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) 3Sum | 🟡 Medium | Two Pointers | [View →](./topics/two-pointers/15-3sum/) |
-| 3844 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Number of Ways to Assign Edge Weights I | 🟡 Medium | Trees | [View →](./topics/trees/3844-number-of-ways-to-assign-edge-weights-i/) |
-| 812 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Rotate String | 🟢 Easy | Strings | [View →](./topics/strings/812-rotate-string/) |
-| 8 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) String to Integer (atoi) | 🟡 Medium | Strings | [View →](./topics/strings/8-string-to-integer-atoi/) |
-| 5 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Longest Palindromic Substring | 🟡 Medium | Strings | [View →](./topics/strings/5-longest-palindromic-substring/) |
-| 451 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Sort Characters By Frequency | 🟡 Medium | Strings | [View →](./topics/strings/451-sort-characters-by-frequency/) |
-| 43 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Multiply Strings | 🟡 Medium | Strings | [View →](./topics/strings/43-multiply-strings/) |
-| 3405 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Count the Number of Special Characters II | 🟡 Medium | Strings | [View →](./topics/strings/3405-count-the-number-of-special-characters-ii/) |
+| # | Problem | Difficulty | Topic | Date | Solution |
+|---|---------|------------|-------|------|----------|
+| 4346 | 🟠 LC Subsequence After One Replacement | 🟡 Medium | Dynamic Programming | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4346-subsequence-after-one-replacement/subsequence-after-one-replacement.java) |
+| 2388 | 🟠 LC Replace Elements In An Array | 🟡 Medium | Arrays | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2388-replace-elements-in-an-array/replace-elements-in-an-array.java) |
+| 2393 | 🟠 LC Match Substring After Replacement | 🔴 Hard | Trees | 2026-12-09 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2393-match-substring-after-replacement/match-substring-after-replacement.java) |
+| 2201 | 🟠 LC Valid Arrangement Of Pairs | 🔴 Hard | General | 2026-12-06 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.java) |
+| 3860 | 🟠 LC Resulting String After Adjacent Removals | 🟡 Medium | Strings | 2026-12-05 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.java) |
+| 1309 | 🟠 LC Sort Items By Groups Respecting Dependencies | 🔴 Hard | General | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1309-sort-items-by-groups-respecting-dependencies/sort-items-by-groups-respecting-dependencies.java) |
+| 4264 | 🟠 LC First Matching Character From Both Ends | 🟢 Easy | Strings | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.java) |
+| 1308 | 🟠 LC Smallest String With Swaps | 🟡 Medium | Strings | 2026-12-02 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1308-smallest-string-with-swaps/smallest-string-with-swaps.java) |
+| 1459 | 🟠 LC Apply Discount Every N Orders | 🟡 Medium | General | 2026-11-30 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1459-apply-discount-every-n-orders/apply-discount-every-n-orders.java) |
+| 3742 | 🟠 LC Maximum Number Of Items From Sale I | 🟡 Medium | General | 2026-11-28 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.java) |
+| 3625 | 🟠 LC Stone Removal Game | 🟢 Easy | General | 2026-11-26 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3625-stone-removal-game/stone-removal-game.java) |
+| 4105 | 🟠 LC Smallest Unique Subarray | 🔴 Hard | Arrays | 2026-11-25 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4105-smallest-unique-subarray/smallest-unique-subarray.java) |
 <!-- RECENT:END -->
 
 ---
