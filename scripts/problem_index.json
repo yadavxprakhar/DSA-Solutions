@@ -1308,5 +1308,10 @@
     "title": "Maximum Product of Three Elements After One Replacement",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-2193-count-fertile-pyramids-in-a-land": {
+    "title": "Count Fertile Pyramids in a Land",
+    "difficulty": "hard",
+    "platform": "leetcode"
   }
 }
