@@ -1313,5 +1313,10 @@
     "title": "Count Fertile Pyramids in a Land",
     "difficulty": "hard",
     "platform": "leetcode"
+  },
+  "lc-2103-find-all-groups-of-farmland": {
+    "title": "Find All Groups of Farmland",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
