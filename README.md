@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 2103 | 🟠 LC Find All Groups Of Farmland | ⚪ Unknown | General | 2026-12-15 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2103-find-all-groups-of-farmland/find-all-groups-of-farmland.java) |
 | 2193 | 🟠 LC Count Fertile Pyramids In A Land | 🔴 Hard | General | 2026-12-14 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.java) |
 | 4101 | 🟠 LC Maximum Product Of Three Elements After One Replacement | 🟡 Medium | Dynamic Programming | 2026-12-12 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.java) |
 | 4346 | 🟠 LC Subsequence After One Replacement | 🟡 Medium | Dynamic Programming | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4346-subsequence-after-one-replacement/subsequence-after-one-replacement.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 4264 | 🟠 LC First Matching Character From Both Ends | 🟢 Easy | Strings | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.java) |
 | 1308 | 🟠 LC Smallest String With Swaps | 🟡 Medium | Strings | 2026-12-02 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1308-smallest-string-with-swaps/smallest-string-with-swaps.java) |
 | 1459 | 🟠 LC Apply Discount Every N Orders | 🟡 Medium | General | 2026-11-30 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1459-apply-discount-every-n-orders/apply-discount-every-n-orders.java) |
-| 3742 | 🟠 LC Maximum Number Of Items From Sale I | 🟡 Medium | General | 2026-11-28 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.java) |
 <!-- RECENT:END -->
 
 ---
