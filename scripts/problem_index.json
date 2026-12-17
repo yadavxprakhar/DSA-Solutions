@@ -1318,5 +1318,10 @@
     "title": "Find All Groups of Farmland",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
