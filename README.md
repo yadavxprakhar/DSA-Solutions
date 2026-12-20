@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 2227 | 🟠 LC Sum Of Subarray Ranges | ⚪ Unknown | Arrays | 2026-12-20 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2227-sum-of-subarray-ranges/sum-of-subarray-ranges.java) |
 | 4098 | 🟠 LC Longest Non Decreasing Subarray After Replacing At Most One Element | 🟡 Medium | Arrays | 2026-12-16 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/tree/main/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | 2103 | 🟠 LC Find All Groups Of Farmland | 🟡 Medium | General | 2026-12-15 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2103-find-all-groups-of-farmland/find-all-groups-of-farmland.java) |
 | 2193 | 🟠 LC Count Fertile Pyramids In A Land | 🔴 Hard | General | 2026-12-14 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 3860 | 🟠 LC Resulting String After Adjacent Removals | 🟡 Medium | Strings | 2026-12-05 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.java) |
 | 1309 | 🟠 LC Sort Items By Groups Respecting Dependencies | 🔴 Hard | General | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1309-sort-items-by-groups-respecting-dependencies/sort-items-by-groups-respecting-dependencies.java) |
 | 4264 | 🟠 LC First Matching Character From Both Ends | 🟢 Easy | Strings | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.java) |
-| 1308 | 🟠 LC Smallest String With Swaps | 🟡 Medium | Strings | 2026-12-02 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1308-smallest-string-with-swaps/smallest-string-with-swaps.java) |
 <!-- RECENT:END -->
 
 ---
