@@ -1323,5 +1323,10 @@
     "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-2227-sum-of-subarray-ranges": {
+    "title": "Sum of Subarray Ranges",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
