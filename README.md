@@ -121,18 +121,20 @@ DSA-Solutions/
 ## 🔥 Recent Activity
 
 <!-- RECENT:START -->
-| # | Problem | Difficulty | Topic | Solution |
-|---|---------|------------|-------|---------|
-| 2634 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Minimum Common Value | 🟡 Medium | Two Pointers | [View →](./topics/two-pointers/2634-minimum-common-value/) |
-| 16 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) 3Sum Closest | 🟡 Medium | Two Pointers | [View →](./topics/two-pointers/16-3sum-closest/) |
-| 15 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) 3Sum | 🟡 Medium | Two Pointers | [View →](./topics/two-pointers/15-3sum/) |
-| 3844 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Number of Ways to Assign Edge Weights I | 🟡 Medium | Trees | [View →](./topics/trees/3844-number-of-ways-to-assign-edge-weights-i/) |
-| 812 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Rotate String | 🟢 Easy | Strings | [View →](./topics/strings/812-rotate-string/) |
-| 8 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) String to Integer (atoi) | 🟡 Medium | Strings | [View →](./topics/strings/8-string-to-integer-atoi/) |
-| 5 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Longest Palindromic Substring | 🟡 Medium | Strings | [View →](./topics/strings/5-longest-palindromic-substring/) |
-| 451 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Sort Characters By Frequency | 🟡 Medium | Strings | [View →](./topics/strings/451-sort-characters-by-frequency/) |
-| 43 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Multiply Strings | 🟡 Medium | Strings | [View →](./topics/strings/43-multiply-strings/) |
-| 3405 | ![LC](https://img.shields.io/badge/LC-FFA116?style=flat-square&logo=leetcode&logoColor=white) Count the Number of Special Characters II | 🟡 Medium | Strings | [View →](./topics/strings/3405-count-the-number-of-special-characters-ii/) |
+| # | Problem | Difficulty | Topic | Date | Solution |
+|---|---------|------------|-------|------|----------|
+| 2340 | 🟠 LC Total Appeal Of A String | 🔴 Hard | Strings | 2026-12-23 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2340-total-appeal-of-a-string/total-appeal-of-a-string.java) |
+| 2227 | 🟠 LC Sum Of Subarray Ranges | 🟡 Medium | Arrays | 2026-12-20 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2227-sum-of-subarray-ranges/sum-of-subarray-ranges.java) |
+| 4098 | 🟠 LC Longest Non Decreasing Subarray After Replacing At Most One Element | 🟡 Medium | Arrays | 2026-12-16 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/tree/main/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| 2103 | 🟠 LC Find All Groups Of Farmland | 🟡 Medium | General | 2026-12-15 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2103-find-all-groups-of-farmland/find-all-groups-of-farmland.java) |
+| 2193 | 🟠 LC Count Fertile Pyramids In A Land | 🔴 Hard | General | 2026-12-14 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.java) |
+| 4101 | 🟠 LC Maximum Product Of Three Elements After One Replacement | 🟡 Medium | Dynamic Programming | 2026-12-12 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.java) |
+| 4346 | 🟠 LC Subsequence After One Replacement | 🟡 Medium | Dynamic Programming | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/4346-subsequence-after-one-replacement/subsequence-after-one-replacement.java) |
+| 2388 | 🟠 LC Replace Elements In An Array | 🟡 Medium | Arrays | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2388-replace-elements-in-an-array/replace-elements-in-an-array.java) |
+| 2393 | 🟠 LC Match Substring After Replacement | 🔴 Hard | Trees | 2026-12-09 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2393-match-substring-after-replacement/match-substring-after-replacement.java) |
+| 2201 | 🟠 LC Valid Arrangement Of Pairs | 🔴 Hard | General | 2026-12-06 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.java) |
+| 3860 | 🟠 LC Resulting String After Adjacent Removals | 🟡 Medium | Strings | 2026-12-05 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.java) |
+| 1309 | 🟠 LC Sort Items By Groups Respecting Dependencies | 🔴 Hard | General | 2026-12-04 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/1309-sort-items-by-groups-respecting-dependencies/sort-items-by-groups-respecting-dependencies.java) |
 <!-- RECENT:END -->
 
 ---
