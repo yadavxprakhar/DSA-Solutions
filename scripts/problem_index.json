@@ -1328,5 +1328,10 @@
     "title": "Sum of Subarray Ranges",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-2340-total-appeal-of-a-string": {
+    "title": "Total Appeal of A String",
+    "difficulty": "hard",
+    "platform": "leetcode"
   }
 }
