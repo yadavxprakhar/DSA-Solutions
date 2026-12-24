@@ -1333,5 +1333,10 @@
     "title": "Total Appeal of A String",
     "difficulty": "hard",
     "platform": "leetcode"
+  },
+  "lc-319-bulb-switcher": {
+    "title": "Bulb Switcher",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
