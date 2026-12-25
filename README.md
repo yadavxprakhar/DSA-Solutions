@@ -123,6 +123,7 @@ DSA-Solutions/
 <!-- RECENT:START -->
 | # | Problem | Difficulty | Topic | Date | Solution |
 |---|---------|------------|-------|------|----------|
+| 672 | 🟠 LC Bulb Switcher Ii | ⚪ Unknown | General | 2026-12-25 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/672-bulb-switcher-ii/bulb-switcher-ii.java) |
 | 319 | 🟠 LC Bulb Switcher | 🟡 Medium | General | 2026-12-24 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/tree/main/319-bulb-switcher) |
 | 2340 | 🟠 LC Total Appeal Of A String | 🔴 Hard | Strings | 2026-12-23 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2340-total-appeal-of-a-string/total-appeal-of-a-string.java) |
 | 2227 | 🟠 LC Sum Of Subarray Ranges | 🟡 Medium | Arrays | 2026-12-20 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2227-sum-of-subarray-ranges/sum-of-subarray-ranges.java) |
@@ -134,7 +135,6 @@ DSA-Solutions/
 | 2388 | 🟠 LC Replace Elements In An Array | 🟡 Medium | Arrays | 2026-12-11 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2388-replace-elements-in-an-array/replace-elements-in-an-array.java) |
 | 2393 | 🟠 LC Match Substring After Replacement | 🔴 Hard | Trees | 2026-12-09 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2393-match-substring-after-replacement/match-substring-after-replacement.java) |
 | 2201 | 🟠 LC Valid Arrangement Of Pairs | 🔴 Hard | General | 2026-12-06 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.java) |
-| 3860 | 🟠 LC Resulting String After Adjacent Removals | 🟡 Medium | Strings | 2026-12-05 | [View →](https://github.com/yadavxprakhar/DSA-Solutions/blob/main/3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.java) |
 <!-- RECENT:END -->
 
 ---
