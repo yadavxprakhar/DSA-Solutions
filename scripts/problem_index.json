@@ -1338,5 +1338,10 @@
     "title": "Bulb Switcher",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-672-bulb-switcher-ii": {
+    "title": "Bulb Switcher II",
+    "difficulty": "medium",
+    "platform": "leetcode"
   }
 }
