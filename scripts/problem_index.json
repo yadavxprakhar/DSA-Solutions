@@ -1343,5 +1343,10 @@
     "title": "Bulb Switcher II",
     "difficulty": "medium",
     "platform": "leetcode"
+  },
+  "lc-278-first-bad-version": {
+    "title": "First Bad Version",
+    "difficulty": "easy",
+    "platform": "leetcode"
   }
 }
